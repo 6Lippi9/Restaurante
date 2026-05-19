@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detalhes</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h1 class="logo">5estrelas</h1>
+
+    <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="cardapio.html">Cardápio</a></li>
+        <li><a href="detalhes.html">Detalhes</a></li>
+    </ul>
+</nav>
+
+<section class="container">
+
+    <div class="detalhes">
+
+        <img src="hamburguer.png">
+
+        <br><br>
+
+        <h2>Hamburguer artesanal</h2>
+
+        <br>
+
+        <p>
+            O carro chefe da casa, Hambúrguer artesanal vem com pão brioche,
+            molho especial da casa, bacon crocante, salada fresca, duas carnes suculentas muuuito e queijo cheddar!
+        </p>
+
+        <br>
+
+        <button class="comprar">
+            Compre agora!
+        </button>
+
+        <form>
+
+            <input
+            type="email"
+            placeholder="Digite seu e-mail"
+            required>
+
+            <label>
+                <input type="checkbox" required>
+                Aceito os termos de uso
+            </label>
+
+            <button type="submit">
+                Cadastrar-se
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<script>
+const form = document.querySelector("form")
+
+form.addEventListener("submit", function(e){
+
+    e.preventDefault()
+
+    alert("E-mail cadastrado com sucesso!")
+})
+</script>
+
+</body>
+</html>
